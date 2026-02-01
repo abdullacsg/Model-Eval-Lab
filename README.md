@@ -1,7 +1,4 @@
-# Model Evaluation Lab 
-A complete end‑to‑end machine learning project that loads, cleans, preprocesses, trains, and evaluates multiple ML models on the CICIDS2017 Intrusion Detection Dataset.
-
-## Model‑Eval‑Lab
+# Model‑Eval‑Lab
 A unified machine learning pipeline to load, clean, preprocess, balance, train, and evaluate several ML models on the CICIDS2017 dataset—one of the most widely used intrusion‑detection benchmarks.
 This repository includes:
 
